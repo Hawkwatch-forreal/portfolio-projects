@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SPOTS-RESEARCH | Shred the Board</title><link rel="stylesheet" href="../style.css"><body class="document"><header class="top"><a href="../index.html#archive">← Case study / archive</a><span>SHRED THE BOARD</span></header><main class="doc"><p class="eyebrow">SOURCE DOCUMENT · ORIGINAL ENGLISH</p><h1>Shred the Board · Spots</h1>
+<p>Project by [Abdelbasset Ghenam]</p>
+<p><strong>Decision to support.</strong> I want somewhere suitable to skate. How do I find it, and how do I know it’s worth going there?</p>
+<h2>Research walkthrough</h2>
+<p>This is a desk walkthrough of real search results, listing records and product documentation. The desktop control connection was unavailable. The notes distinguish a result I retrieved or followed from a control I could only read about.</p>
+<table>
+<thead>
+<tr>
+<th>Reference and route</th>
+<th>What helped</th>
+<th>What was missing or uncertain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.concretedisciples.com/skatepark-directory/search-results/?criteria=2&amp;dir=3&amp;jr_address=Toronto&amp;jr_latitude=43.6534817&amp;jr_longitude=-79.3839347&amp;jr_radius=25&amp;query=all">Concrete Disciples · Toronto radius results</a> → <a href="https://www.concretedisciples.com/global-skatepark-directory/canada-skateparks/ontario-skateparks/underpass-skatepark/">Underpass skatepark</a></td>
+<td>Retrieved the indexed Toronto/radius result with a web lookup. Compared distance, surface and fee on the returned rows, then opened Underpass. Its address, map, directions and nearby spots were useful for orientation.</td>
+<td>Some rows supplied more detail than others, and a closed record appeared in the results. The Underpass record didn’t give a current permission check, skate hours or obstacle inventory. The direct search form was unavailable in the research tool. Treat it as a lead.</td>
+</tr>
+<tr>
+<td><a href="https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/sports/skateboarding-bmx-mountain-biking/">City of Toronto · skatepark listings</a> → <a href="https://www.toronto.ca/community-people/get-involved/public-consultations/infrastructure-projects/rehabilitation-of-eastern-adelaide-bridges/">bridge works notice</a></td>
+<td>Searched the operator listing for Underpass. It identified a concrete pad, ledges, rails, approach and washroom availability. A separate operator search returned the project notice, which says the skate area closes for the remaining work through the end of 2026 while some other park uses continue.</td>
+<td>Useful terrain and access facts lived on different pages. A park being open does not establish that the specific skate area is open. The closure notice supports separating venue hours and skate permission and recording which source was checked.</td>
+</tr>
+<tr>
+<td><a href="https://www.alltrails.com/canada/ontario/toronto">AllTrails · Toronto results</a> → <a href="https://support.alltrails.com/hc/en-us/articles/360035317691-How-to-search-for-trails">search guide</a> → <a href="https://support.alltrails.com/hc/en-us/articles/360034969432-How-to-use-map-view-to-search-for-trails">map view</a> and <a href="https://support.alltrails.com/hc/en-us/articles/360041612232-How-to-use-list-view-to-explore-trails">list view</a></td>
+<td>Opened the actual Toronto results and followed High Park Loop. The list preview allowed comparison by difficulty, distance and time before opening an item. The product documentation shows a shared search, list/map switching and a card on pin selection.</td>
+<td>The interaction between tabs is documented. I did not drive the live map toggle. Trail difficulty is no substitute for surface, obstacle and skate-permission fields.</td>
+</tr>
+<tr>
+<td><a href="https://skateboardgb.org/beginners/learn-to-skate-guide/">Skateboard GB beginner guide</a> · <a href="https://skateboardgb.org/skate/skateparks-spaces/skateboard-etiquette/">etiquette</a></td>
+<td>The guide establishes stance, pushing, turning and stopping as useful starting context. The etiquette guidance supports choosing clear space and sharing the approach.</td>
+<td>It does not validate our filter wording or any local spot.</td>
+</tr>
+</tbody>
+</table>
+<h2>Two decision paths</h2>
+<ul>
+<li><strong>First-time skater.</strong> “I’m learning to push and stop.” Search by city with location off. Apply Flatground, compare the surface and skating window, check the source, then open the Foundry Banks drill. A smooth, clear area is the design recommendation for this example. Whether beginners recognize “flatground” without extra explanation is an assumption.</li>
+<li><strong>Experienced skater.</strong> “I want a down rail.” Apply Down rail and select Rivet Yard. Check the obstacle, surface and access, then read the approach and landing notes. The operator’s listing demonstrates that obstacle-level detail can exist. Prioritizing a runout note over photos, dimensions or crowd information is an assumption to test.</li>
+</ul>
+<h2>Design choices</h2>
+<table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Result card</td>
+<td>Name, distance and locality, surface, exact terrain/obstacle, explicit skate permission and its time window, then venue hours. Ratings are excluded from this prototype because they do not answer the trip decision.</td>
+</tr>
+<tr>
+<td>Detail</td>
+<td>Repeat the critical facts. Add the source and check date, approach and conditions or evidence limits, and a suitable drill. An unconfirmed entry includes the last attempted check and a confirmed alternative.</td>
+</tr>
+<tr>
+<td>Location off</td>
+<td>The city and exact spot-name examples are open from Search. The location control demonstrates the denied/unavailable case without using a real permission prompt.</td>
+</tr>
+<tr>
+<td>State and filters</td>
+<td>Map and List show the same result set. A view switch preserves the query, applied filter and highlighted spot. Filter options change a draft until Apply, and Clear resets the draft. Back from detail uses the original view and selection.</td>
+</tr>
+<tr>
+<td>Recovery</td>
+<td>Eastbank bowl yields no result and offers Foundry District. If the schematic map is unavailable, the list still shows the same cards. Unknown access is written explicitly. The prototype’s geometry, spots, distances, times and cited operator notices are fictional.</td>
+</tr>
+</tbody>
+</table>
+<h3>Test with skaters</h3>
+<p>Recruit both a first-time skater and someone looking for a specific obstacle. Ask each person to choose one of the fictional spots with location off and explain whether they would go there now. Watch for confusion between venue hours and skate permission. Then ask them to switch views, apply and clear a filter, open and return from a detail, and recover from no results without help. Record time to a confident choice, wrong-access interpretations, and failures to retain context. No skaters were observed in this pass.</p>
+<h3>Browser and Present verification</h3>
+<p>In a browser, test real search input and autocomplete, denied and granted geolocation, map failures, retained scroll and filters, keyboard focus order and restoration, Escape on the filter sheet, screen reader reading order, and touch scrolling. The prototype uses authored fixture routes. The design file’s extra states include a longer spot name, wrapped filters and a fourth result to inspect Auto Layout.</p>
+</main></body></html>

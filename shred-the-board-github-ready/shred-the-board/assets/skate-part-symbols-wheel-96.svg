@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Wheel">
+  <title>Wheel</title>
+  <g fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 20 48 C 20 35.2971 30.2971 25 43 25 C 55.7029 25 66 35.2971 66 48 C 66 60.7029 55.7029 71 43 71 C 30.2971 71 20 60.7029 20 48 Z"/>
+    <path d="M 43 25 L 52 25 C 66 25 76 35 76 48 C 76 61 66 71 52 71 L 43 71"/>
+    <path d="M 33 48 C 33 42.477 37.477 38 43 38 C 48.523 38 53 42.477 53 48 C 53 53.523 48.523 58 43 58 C 37.477 58 33 53.523 33 48 Z"/>
+    <path d="M 38.5 48 C 38.5 45.5147 40.5147 43.5 43 43.5 C 45.4853 43.5 47.5 45.5147 47.5 48 C 47.5 50.4853 45.4853 52.5 43 52.5 C 40.5147 52.5 38.5 50.4853 38.5 48 Z"/>
+  </g>
+</svg>

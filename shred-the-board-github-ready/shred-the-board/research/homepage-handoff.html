@@ -1,0 +1,154 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HOMEPAGE-HANDOFF | Shred the Board</title><link rel="stylesheet" href="../style.css"><body class="document"><header class="top"><a href="../index.html#archive">← Case study / archive</a><span>SHRED THE BOARD</span></header><main class="doc"><p class="eyebrow">SOURCE DOCUMENT · ORIGINAL ENGLISH</p><h1>Homepage handoff</h1>
+<p>The editable reference is Shred the Board System v3.figcraft [design reference]. Read <strong>Homepage Handoff</strong>, <strong>Ecosystem Flows</strong>, <strong>Foundations</strong>, <strong>Components</strong>, and <a href="skate-knowledge.html">SKATE-KNOWLEDGE.md</a>. The homepage frames are the next design task.</p>
+<h2>Two leading actions</h2>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Action</th>
+<th>Destination and first view</th>
+<th>FigCraft components</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary</td>
+<td>Find a spot</td>
+<td><strong>Spots › Map and list</strong>. Show city search and optional current location. Offer Flat ground as a quick filter. Show access and surface in results and an equivalent list when the map cannot be used.</td>
+<td>Navigation, Button, Search, Filter, Map pin and Spot</td>
+</tr>
+<tr>
+<td>Secondary</td>
+<td>Start a lesson</td>
+<td><strong>Learn › First sessions › Push and stop</strong>. Show a short drill preview, a clear start action and optional skill guidance. Include flatground, equipment and access needs. Browsing and starting work for visitors.</td>
+<td>Navigation, Button, Lesson and Progress indicator</td>
+</tr>
+</tbody>
+</table>
+<p>Suggested route contracts for the design are Spots map/list [design reference] and Push and stop [design reference]. These are proposed internal paths, not live URLs. Secondary references in the fixture are Foundry Banks [design reference], Wheel size on rough ground [design reference], Anatomy of a skateboard [design reference], Foundry F825 in Shop [design reference], and public pushing Q&amp;A [design reference]. Route IDs should retain spot, drill, or part context across sign-in.</p>
+<h2>Visual system from Foundations</h2>
+<ul>
+<li>Grip black <strong>#111113</strong>, chalk <strong>#F3F0E8</strong>, washed blue <strong>#91B8D8</strong>, and chartreuse <strong>#D5FA45</strong>. Use washed blue for maps and learning, quiet paper for reading, and a restrained chartreuse selection or action. Grip/chalk is 16.56:1, grip/washed blue 9.03:1, grip/chartreuse 15.80:1. Chartreuse on chalk is 1.05:1.</li>
+<li>Montserrat for display, Inter for reading and UI. Page titles are 56/60 desktop, 44/48 tablet, and 36/40 phone. Phone brand display can use 48/50. Reading base 16/24, tabular figures for counts and specs. Keep brand language separate from the functional action copy.</li>
+<li>Use the 4 px spacing system, 1 px seams, 2 px focus outline with a 2 px gap, 4 px control radius and at least 44 px tap targets. Prefer neutral strokes and solid colors. Draw focus blue on chalk and chalk on grip. Reserve grip tape grain for the brand surface.</li>
+<li>Breakpoints and grids from v2.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Viewport</th>
+<th>Columns</th>
+<th>Outer margins</th>
+<th>Gutters</th>
+<th>Reuse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1440 px</td>
+<td>12</td>
+<td>64 px</td>
+<td>24 px</td>
+<td>Desktop Navigation with grouped disclosures, visible search, and separate sign-in.</td>
+</tr>
+<tr>
+<td>834 px</td>
+<td>8</td>
+<td>32 px</td>
+<td>20 px</td>
+<td>Tablet Navigation with search and menu controls. Maintain reading order when content reflows.</td>
+</tr>
+<tr>
+<td>390 px</td>
+<td>4</td>
+<td>20 px</td>
+<td>12 px</td>
+<td>Phone Navigation and the labeled SNAP menu. Give priority actions and results an unambiguous reading order.</td>
+</tr>
+</tbody>
+</table>
+<h2>Reference content and artwork</h2>
+<p>Use the <strong>fictional</strong> Foundry Banks example as a small proof point. Concrete, flatground, low ledge and mock public hours 9 am–8 pm link to the <strong>Push and stop</strong> 12-minute lesson and the <strong>Wheel size on rough ground</strong> guide. The mock spot has an alternate <strong>Access unknown</strong> state with a confirmed alternative. Use <strong>Foundry F825 trucks</strong>, a fictional 8.25 in axle example, when a setup explanation is needed. The mock deck–truck match does not establish wheel clearance. When specs are missing, use <strong>Fit unconfirmed</strong> and show how to resolve it. The public Q&amp;A links only the spot and drill. Mika’s 15-minute practice log stays private.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Recommended placement</th>
+<th>Label and limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deck</td>
+<td>Shop category “Decks”, setup width step, Learn stance illustration</td>
+<td>Show “Deck” when the glyph is unfamiliar. Use alongside stance copy, not for the whole setup.</td>
+</tr>
+<tr>
+<td>Complete</td>
+<td>Shop “Completes”, first-board guidance, Library assembled view, SNAP geometry</td>
+<td>“Complete skateboard” when content is ambiguous. In SNAP, use Open menu / Close menu as the control’s accessible name.</td>
+</tr>
+<tr>
+<td>Wheel</td>
+<td>Shop “Wheels”, spot-to-wheel guide link, loading artwork</td>
+<td>“Wheels” for browse; “Loading” status for an actual request. Do not use the symbol for a location pin.</td>
+</tr>
+<tr>
+<td>Truck</td>
+<td>Shop “Trucks”, steering and fit details, Library exploded view</td>
+<td>Use “Truck” or “Truck fit”. Avoid standalone use where it could mean a vehicle or represent the entire board.</td>
+</tr>
+</tbody>
+</table>
+<p>Use the <a href="../assets/skate-part-symbols-preview.webp">symbol preview</a> and the 24 px and 96 px SVGs in the same folder. The 24 px set is for controls and categories. The 96 px set is for explanation. Use currentColor for the vectors and pair unfamiliar symbols with labels. Keep v2's six area icons in navigation.</p>
+<h2>Motion contracts</h2>
+<ul>
+<li>The linked <strong>Wheel loader</strong> preview has rest and four 90° turns. Preserve the 360 ms/revolution clockwise linear loop while a request is pending. Idle is still. Completion stops and announces the result once. Error stops, shows an inline message and offers Retry. Reduced motion keeps the wheel still, including during loading. The preview’s Play and Stop controls simulate pending state.</li>
+<li>The linked <strong>SNAP menu</strong> prototype keeps its existing 72 ms tail contact, 160 ms clearance and 250 ms menu-open endpoints. The board drawing is decorative. Links should be available on activation, and reduced motion opens instantly with a still board. Escape closes and restores trigger focus in implementation. Use the separate reduced-motion prototype.</li>
+<li>The v3 pass checks saved targets, timings and rendered states. Manual Present-mode checks for clicking Open/Close, Escape, focus return and smooth interpolation remain part of the homepage prototype review.</li>
+</ul>
+<h2>V2 audit and ownership</h2>
+<table>
+<thead>
+<tr>
+<th>Page or component</th>
+<th>Gap and v3 response</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ecosystem and Ecosystem Flows</td>
+<td>Good public and signed-in gates, but no canonical source policy. Skate Knowledge adds access, condition, provenance and correction rules.</td>
+<td><strong>Owner before publishing real spots.</strong> Select the launch geography, source owners, permission model, verification cadence, and who handles takedowns.</td>
+</tr>
+<tr>
+<td>Foundations and Components</td>
+<td>Palette, responsive behavior and component families were already defined. V3 examples reuse current components; the old mock 149 code has been replaced by F825.</td>
+<td><strong>Launch-ready design.</strong> Confirm product feed and SKU/spec provenance before a real Shop fit claim.</td>
+</tr>
+<tr>
+<td>Learn and Profile &amp; Progress</td>
+<td>The entry path existed. V3 adds prerequisites and alternate drills without connecting difficulty to XP.</td>
+<td><strong>Launch-ready design.</strong> First lesson can open publicly. Preserve the existing practice ledger and private log.</td>
+</tr>
+<tr>
+<td>Icons &amp; Motion</td>
+<td>V2 had a wheel and deck sequence but no shared part family. V3 links the original loader and SNAP geometry to shared masters and documents state rules.</td>
+<td><strong>Launch design.</strong> Confirm in Present mode, then validate actual keyboard focus in implementation.</td>
+</tr>
+<tr>
+<td>Ecosystem Flows › Launch scope</td>
+<td>Shop supports comparison and saved setups. Direct checkout needs stock, merchant, returns and support ownership.</td>
+<td><strong>Later / owner.</strong> Checkout placement and pricing claims wait for those decisions.</td>
+</tr>
+<tr>
+<td>Community</td>
+<td>Public Q&amp;A, report and block are specified. Clips need consent and moderation capacity. Crew invites need organizer roles, age rules and location-sharing boundaries. Chat needs consent, retention, safety, and staff coverage.</td>
+<td><strong>Launch:</strong> public Q&amp;A with reporting and blocking. <strong>Later / owner:</strong> media posting rollout, crews, invites and private chat.</td>
+</tr>
+</tbody>
+</table>
+<h3>Unslop review</h3>
+<p>The visual pass keeps the original type, palette and grid. The bare Deck keeps its underside clear, while Complete shows an axle and wheels at 24 px. The motion variants inherit the same shaped parts rather than separate skate metaphors. Clear part names and short next steps carry the meaning. The Foundry fixture puts access, surface and fit evidence ahead of rating. <a href="https://heydamir.design/unslop">Unslop by Damir Sokolovsky</a></p>
+</main></body></html>

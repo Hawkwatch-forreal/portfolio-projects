@@ -1,0 +1,471 @@
+[
+  {
+    "file": "HOMEPAGE-HANDOFF.md",
+    "bytes": 8075,
+    "sha256": "4683d984b89b177af08e2ab275e3b69396baae9702cfd80a8fad402ca8c4c239",
+    "type": "md",
+    "public_asset": "research/homepage-handoff.html"
+  },
+  {
+    "file": "LEARN-RESEARCH.md",
+    "bytes": 6468,
+    "sha256": "4bcca6eee51e3bf0fdac59c4fbc16f10a039982a446018772fc9ced9f6495fd7",
+    "type": "md",
+    "public_asset": "research/learn-research.html"
+  },
+  {
+    "file": "Learn Responsive Flow.png",
+    "bytes": 2604714,
+    "sha256": "bea5148fd20a315efa888ff1a9f3770639593ebf5d639764686b7dad42a6a4a7",
+    "type": "png",
+    "public_asset": "assets/learn-responsive-flow.png"
+  },
+  {
+    "file": "SKATE-KNOWLEDGE.md",
+    "bytes": 16684,
+    "sha256": "2eae15666505ac3dea172b73bb36646fc82b08d2b27f3ae0f1f3979d1613f774",
+    "type": "md",
+    "public_asset": "research/skate-knowledge.html"
+  },
+  {
+    "file": "SPOTS-RESEARCH.md",
+    "bytes": 6507,
+    "sha256": "21a11e714318452dcf4230984357fafa342561a19f52e0d4594bed30867607eb",
+    "type": "md",
+    "public_asset": "research/spots-research.html"
+  },
+  {
+    "file": "Shred the Board - Destination Pages/Planche comparative/Community.png",
+    "bytes": 299872,
+    "sha256": "7598396c3468f94387b2ca5e9dae8713c6468a7924f9468f71c79d4cfa93b38e",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-destination-pages-planche-comparative-community.webp"
+  },
+  {
+    "file": "Shred the Board - Destination Pages/Planche comparative/Learn.png",
+    "bytes": 299372,
+    "sha256": "0b2ba75a1807db288baf3335ea3fdcf97ab33c111836e7a1235bc616f2681dc7",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-destination-pages-planche-comparative-learn.webp"
+  },
+  {
+    "file": "Shred the Board - Destination Pages/Planche comparative/Shop.png",
+    "bytes": 284584,
+    "sha256": "28dd991537971c31f174a702b51e019ab2b383d342fdf1ffb09755432da83859",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-destination-pages-planche-comparative-shop.webp"
+  },
+  {
+    "file": "Shred the Board - Destination Pages/Planche comparative/Spots.png",
+    "bytes": 311163,
+    "sha256": "849f201b5be968ef92aca50e15dcf848cc11c81e3e755996a401145c8f00053d",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-destination-pages-planche-comparative-spots.webp"
+  },
+  {
+    "file": "Shred the Board - Destination Pages/Shred the Board - Destination Pages.fig",
+    "bytes": 115612,
+    "sha256": "bc8bc1317414768feccbcdfc1209f1ef553db5cf24af7ae88fab653608b199ae",
+    "type": "fig",
+    "status": "Original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board - Destination Pages/Shred the Board - Destination Pages.figcraft",
+    "bytes": 350186,
+    "sha256": "c13c9a4205187db4faf27c2a63b2be03bb787f1b87113bdf8d2b3752fa305b46",
+    "type": "figcraft",
+    "pages": [
+      "Spots",
+      "Learn",
+      "Community",
+      "Shop"
+    ],
+    "node_count": 1989,
+    "status": "Editable original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board - Ecosystem Flows.pdf",
+    "bytes": 408611,
+    "sha256": "2579d7f94fb9a30d748fb73a23eec5a61e4b20b997a02b42f72607cb9e867243",
+    "type": "pdf",
+    "public_asset": "docs/ecosystem-flows.pdf"
+  },
+  {
+    "file": "Shred the Board - Final Homepage/Artwork/Quay Session.png",
+    "bytes": 3026986,
+    "sha256": "cb32f0f2d440dcd82df04e35c6017eb7f4f8df0973beec0475e4ab6dae1d0d26",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-final-homepage-artwork-quay-session.webp"
+  },
+  {
+    "file": "Shred the Board - Final Homepage/Artwork/Street Ollie.png",
+    "bytes": 2827814,
+    "sha256": "ad40950653d3ea461b84c0c2bd02da74c150c324051127c76da49c47bacf07c1",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-final-homepage-artwork-street-ollie.webp"
+  },
+  {
+    "file": "Shred the Board - Final Homepage/Previews/Desktop 1440.png",
+    "bytes": 2183048,
+    "sha256": "225d9a933204b573b2884a08a7fb89859ef4dd3d9cc0a0cb47b152ac5ea659bd",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-final-homepage-previews-desktop-1440.webp"
+  },
+  {
+    "file": "Shred the Board - Final Homepage/Previews/Homepage Comparison.png",
+    "bytes": 3197922,
+    "sha256": "d793b632772bd5a2f2610d506a4d2489d318a9f92b1120e949a7a2df696f518b",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-final-homepage-previews-homepage-comparison.webp"
+  },
+  {
+    "file": "Shred the Board - Final Homepage/Previews/Phone 390.png",
+    "bytes": 749640,
+    "sha256": "510f070699ad587cc031addcdeb4cc3caa6d4022e133e4a087ef8565f007bf0c",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-final-homepage-previews-phone-390.webp"
+  },
+  {
+    "file": "Shred the Board - Final Homepage/Previews/Tablet 834.png",
+    "bytes": 1089039,
+    "sha256": "ab82c32f958937803e5af80a715a816c4cd4b2e99409d59cd8c8c6650e454e0e",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-final-homepage-previews-tablet-834.webp"
+  },
+  {
+    "file": "Shred the Board - Final Homepage/Shred the Board - Final Homepage.fig",
+    "bytes": 6124662,
+    "sha256": "7da666c533be0d4e4c5f3ed81206e422d9dc893c8efcfd0550ccfd8cd8848e5a",
+    "type": "fig",
+    "status": "Original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board - Final Homepage/Shred the Board - Final Homepage.figcraft",
+    "bytes": 6102321,
+    "sha256": "722e6bb2a4d5964273c9caf4f8f3212ec4ee08144034b212d6e5405bfc71e74d",
+    "type": "figcraft",
+    "pages": [
+      "Homepage",
+      "Component Sources"
+    ],
+    "node_count": 1314,
+    "status": "Editable original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/Comparison Board.png",
+    "bytes": 407908,
+    "sha256": "fae3dfac0d01035e7810b334136fa431c325a00c34dc670c9b9a05f498c34aea",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-logo-exploration-comparison-board.webp"
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/Font/Archivo-Variable.ttf",
+    "bytes": 658596,
+    "sha256": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053",
+    "type": "ttf",
+    "status": "Original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/Font/OFL.txt",
+    "bytes": 4388,
+    "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b",
+    "type": "txt",
+    "status": "Original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/SVG/B2-Closed.svg",
+    "bytes": 2041,
+    "sha256": "c66ec1b802ed9fd76fde682c35f48adada7e69d975c9d5545977daae9b590267",
+    "type": "svg",
+    "public_asset": "assets/shred-the-board-logo-exploration-svg-b2-closed.svg"
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/SVG/B2-Open.svg",
+    "bytes": 9874,
+    "sha256": "c01a5effd9e5946350a9b0ce2289d9aec4662c6e76ddab730b640170d4eda83b",
+    "type": "svg",
+    "public_asset": "assets/shred-the-board-logo-exploration-svg-b2-open.svg"
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/SVG/C2-Closed.svg",
+    "bytes": 1952,
+    "sha256": "9e15b511aca4ef8cffdfc6c21b58a3ccdbeeb370558ee9a7bdddabcc760fde7f",
+    "type": "svg",
+    "public_asset": "assets/shred-the-board-logo-exploration-svg-c2-closed.svg"
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/SVG/C2-Open.svg",
+    "bytes": 8877,
+    "sha256": "5101b33ee6bbf59cb9fc02c5f15b3acb2fc628e26a50da21c2a15e9b6414f901",
+    "type": "svg",
+    "public_asset": "assets/shred-the-board-logo-exploration-svg-c2-open.svg"
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/SVG/D2-Closed.svg",
+    "bytes": 1878,
+    "sha256": "a832cd65811650ca52493fef7d8f64a2797b47187de1d79a90eabeaa336dc603",
+    "type": "svg",
+    "public_asset": "assets/shred-the-board-logo-exploration-svg-d2-closed.svg"
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/SVG/D2-Open.svg",
+    "bytes": 8798,
+    "sha256": "23f9056793ab5c0cb9f389513e1f604ca1e372c039b03d251df8493dc53996a4",
+    "type": "svg",
+    "public_asset": "assets/shred-the-board-logo-exploration-svg-d2-open.svg"
+  },
+  {
+    "file": "Shred the Board - Logo Exploration/Shred the Board - Logo Exploration.figcraft",
+    "bytes": 127642,
+    "sha256": "461d1f967730d19bcea72ac4b775d52daa840752c0533e60cc3b6fba8a5e2141",
+    "type": "figcraft",
+    "pages": [
+      "Logo Exploration"
+    ],
+    "node_count": 603,
+    "status": "Editable original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board - Storefront/Comparison previews/01 - Storefront.png",
+    "bytes": 1281285,
+    "sha256": "9cc5ac96a2c06171b9e06929b8a29593a0cb918c9ba5a19d7fdd7a3c37e6ba38",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-storefront-comparison-previews-01-storefront.webp"
+  },
+  {
+    "file": "Shred the Board - Storefront/Comparison previews/02 - Catalog.png",
+    "bytes": 386873,
+    "sha256": "0f2824f77bcc1b75677b17bb61a4cb4d0c2deb0e4085d18ed117c0060b380f94",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-storefront-comparison-previews-02-catalog.webp"
+  },
+  {
+    "file": "Shred the Board - Storefront/Comparison previews/03 - Product detail.png",
+    "bytes": 246423,
+    "sha256": "a599369eebcba7c0901773d9fb2f08eac8fee5f81da1f6b5c010ece85ba1d78b",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-storefront-comparison-previews-03-product-detail.webp"
+  },
+  {
+    "file": "Shred the Board - Storefront/Comparison previews/04 - Cart.png",
+    "bytes": 143426,
+    "sha256": "8cb001de31da845b18a1d6d6206ca08eed2bf4a75346efda2d8d95b64be4f32c",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-storefront-comparison-previews-04-cart.webp"
+  },
+  {
+    "file": "Shred the Board - Storefront/Comparison previews/05 - Guest checkout.png",
+    "bytes": 168889,
+    "sha256": "87065b6da9838d209e60f08fbbdff6a0067bbb5e0198711ce451f3511b0d2a14",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-storefront-comparison-previews-05-guest-checkout.webp"
+  },
+  {
+    "file": "Shred the Board - Storefront/Comparison previews/06 - Confirmation.png",
+    "bytes": 141767,
+    "sha256": "2a944a84c73dab3c2cc0f2de15b15bc7f40834d245199ff87aa47d37b221d6a2",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-storefront-comparison-previews-06-confirmation.webp"
+  },
+  {
+    "file": "Shred the Board - Storefront/Comparison previews/07 - Build my board.png",
+    "bytes": 382891,
+    "sha256": "c9508014da306520746676671b131157f506faf16098ae5e58f6117c70dbb476",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-storefront-comparison-previews-07-build-my-board.webp"
+  },
+  {
+    "file": "Shred the Board - Storefront/STOREFRONT-HANDOFF.md",
+    "bytes": 9193,
+    "sha256": "e08762834fc41068bf1e4678eda254727b22d6fd613c413a098e5a06c9417ed2",
+    "type": "md",
+    "public_asset": "research/storefront-handoff.html"
+  },
+  {
+    "file": "Shred the Board - Storefront/Shred the Board — Storefront.fig",
+    "bytes": 3479551,
+    "sha256": "6e5f0e615e70ddf834c036076b17bb4fa72e9786c03f4e48144fdf4741ecc63e",
+    "type": "fig",
+    "status": "Original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board - Storefront/Shred the Board — Storefront.figcraft",
+    "bytes": 5207610,
+    "sha256": "241e6fa66f8859288a7f132c4bd674dbf0ce9601fce9e502abbbe631fe342ab7",
+    "type": "figcraft",
+    "pages": [
+      "01 / Storefront",
+      "02 / Catalog",
+      "03 / Product detail",
+      "04 / Cart",
+      "05 / Guest checkout",
+      "06 / Confirmation",
+      "07 / Build my board",
+      "Present / Desktop 1440",
+      "Present / Tablet 834",
+      "Present / Phone 390",
+      "Workbench / Components and states"
+    ],
+    "node_count": 34226,
+    "status": "Editable original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board Homepage Previews/Homepage-1440.png",
+    "bytes": 167974,
+    "sha256": "c0a0dbbc54bce4a978ef76409810cfcd52d06859ead22e99e20754d28ab8c18f",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-homepage-previews-homepage-1440.webp"
+  },
+  {
+    "file": "Shred the Board Homepage Previews/Homepage-390.png",
+    "bytes": 116434,
+    "sha256": "97d4ac031a70b10ae7e657bf2551ea57523295a62de8749cf613da577b13f91a",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-homepage-previews-homepage-390.webp"
+  },
+  {
+    "file": "Shred the Board Homepage Previews/Homepage-834.png",
+    "bytes": 137346,
+    "sha256": "d7110f870fe38e051d6383c56c90134c482d5d73f9f10bbac5c62fa718db90c9",
+    "type": "png",
+    "public_asset": "assets/shred-the-board-homepage-previews-homepage-834.webp"
+  },
+  {
+    "file": "Shred the Board Homepage.figcraft",
+    "bytes": 1060144,
+    "sha256": "169181566b83e64815d9291347f3c8d1e239879f6c52f5284b95ad4cee924edd",
+    "type": "figcraft",
+    "pages": [
+      "Homepage · Phone 390",
+      "Homepage · Tablet 834",
+      "Homepage · Desktop 1440",
+      "Ecosystem",
+      "Foundations",
+      "Components",
+      "Icons & Motion",
+      "Ecosystem Flows",
+      "Skate Knowledge",
+      "Skate Part Symbols",
+      "Homepage Handoff"
+    ],
+    "node_count": 4166,
+    "status": "Editable original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board Learn.fig",
+    "bytes": 69008,
+    "sha256": "78bc8f90fc14ad3f3fc6d308d9b49c7a9b2b35b3bab45133d764c4ceec49cb56",
+    "type": "fig",
+    "status": "Original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board Learn.figcraft",
+    "bytes": 161796,
+    "sha256": "95ff16edf01cf0aa0a815d0e29fdc1f9d46ef91269a22b7a52cd5f9a663a9260",
+    "type": "figcraft",
+    "pages": [
+      "Learn — Responsive Flow"
+    ],
+    "node_count": 3140,
+    "status": "Editable original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board Spots.figcraft",
+    "bytes": 476680,
+    "sha256": "1cf53c45e7892ee3775c83166e9e1ad7e9a577cd6890e3119ebb09987ed2fabd",
+    "type": "figcraft",
+    "pages": [
+      "Spots — Responsive Flow"
+    ],
+    "node_count": 4305,
+    "status": "Editable original retained in supplied archive; not published."
+  },
+  {
+    "file": "Shred the Board System v3.figcraft",
+    "bytes": 234273,
+    "sha256": "362b981bf117efa0a0262ba4ecd7b5d44d4f44245afc2d80b2ccc64118fae3fd",
+    "type": "figcraft",
+    "pages": [
+      "Ecosystem",
+      "Foundations",
+      "Components",
+      "Icons & Motion",
+      "Ecosystem Flows",
+      "Skate Knowledge",
+      "Skate Part Symbols",
+      "Homepage Handoff"
+    ],
+    "node_count": 2370,
+    "status": "Editable original retained in supplied archive; not published."
+  },
+  {
+    "file": "Skate Part Symbols/Complete-24.svg",
+    "bytes": 742,
+    "sha256": "a0820de98d16de1559764218f660773a3063ea89a8215d94b57eeda1c99c8206",
+    "type": "svg",
+    "public_asset": "assets/skate-part-symbols-complete-24.svg"
+  },
+  {
+    "file": "Skate Part Symbols/Complete-96.svg",
+    "bytes": 2852,
+    "sha256": "5234153257807f3b20dbc0ed1b83bb2761dae00e800cd41793097463e226d3c7",
+    "type": "svg",
+    "public_asset": "assets/skate-part-symbols-complete-96.svg"
+  },
+  {
+    "file": "Skate Part Symbols/Deck-24.svg",
+    "bytes": 435,
+    "sha256": "1da83ce212757d3d2e5edfd9b5f08ed14bd8d6e083ac2bbc9c5d8f8bda56663e",
+    "type": "svg",
+    "public_asset": "assets/skate-part-symbols-deck-24.svg"
+  },
+  {
+    "file": "Skate Part Symbols/Deck-96.svg",
+    "bytes": 814,
+    "sha256": "80fd3027f287ff4a1c0541a987d9d3b02ecc87bda3685a261cc3c0d90d9a56fd",
+    "type": "svg",
+    "public_asset": "assets/skate-part-symbols-deck-96.svg"
+  },
+  {
+    "file": "Skate Part Symbols/Preview.png",
+    "bytes": 86111,
+    "sha256": "fbcab3aec0352b535593db7fb2edbd537206e4d73e0d72b99e6511cd03b99d5c",
+    "type": "png",
+    "public_asset": "assets/skate-part-symbols-preview.webp"
+  },
+  {
+    "file": "Skate Part Symbols/Truck-24.svg",
+    "bytes": 470,
+    "sha256": "dc4d44ecf97923b284feec0a1394214b82408f867b635ef5905458c0c70e1c5c",
+    "type": "svg",
+    "public_asset": "assets/skate-part-symbols-truck-24.svg"
+  },
+  {
+    "file": "Skate Part Symbols/Truck-96.svg",
+    "bytes": 842,
+    "sha256": "798efc78ffe11d3ec926e2440c2331437330cd9e59943792e1779d631bf23c96",
+    "type": "svg",
+    "public_asset": "assets/skate-part-symbols-truck-96.svg"
+  },
+  {
+    "file": "Skate Part Symbols/Wheel-24.svg",
+    "bytes": 661,
+    "sha256": "0efdcad80177305bcbf1a2eff44896df658b10488f3ee093382fa83764b80f6d",
+    "type": "svg",
+    "public_asset": "assets/skate-part-symbols-wheel-24.svg"
+  },
+  {
+    "file": "Skate Part Symbols/Wheel-96.svg",
+    "bytes": 794,
+    "sha256": "1a8e9e78a20cb1a68297acfaff410d8979e8d5c9d874af4b48478c240f898e42",
+    "type": "svg",
+    "public_asset": "assets/skate-part-symbols-wheel-96.svg"
+  },
+  {
+    "file": "Spots Responsive Flow.png",
+    "bytes": 598306,
+    "sha256": "f1e53a0510608e3991aaec55239a7dcea63ab8b54c6f7f93d6412c0c0d2aaf70",
+    "type": "png",
+    "public_asset": "assets/spots-responsive-flow.webp"
+  }
+]

@@ -1,0 +1,122 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>STOREFRONT-HANDOFF | Shred the Board</title><link rel="stylesheet" href="../style.css"><body class="document"><header class="top"><a href="../index.html#archive">← Case study / archive</a><span>SHRED THE BOARD</span></header><main class="doc"><p class="eyebrow">SOURCE DOCUMENT · ORIGINAL ENGLISH</p><h1>Shred the Board storefront</h1>
+<p>Project by Abdelbasset Ghenam</p>
+<h2>Source of truth</h2>
+<p>The design workspace is <code>[local project file]</code>. It contains the v3 FigCraft design system, the four destination pages, the final editorial homepage and the editable logo exploration. The workspace has no Git root, commerce application manifest or production inventory. The Shop page supplies four fictional product names, specifications and editable illustrations. The final homepage supplies two project-owned editorial image assets from the prior design pass. These depict skating scenes. Product photographs still need to be supplied for a live store.</p>
+<p>The implementation brief is <code>[local project file]</code>. The installed Unslop instructions are at <code>[local project file]</code>, by Damir Sokolovsky, CC BY 4.0. The installed file does not declare a version.</p>
+<h2>Reference inspection</h2>
+<p>All nine requested frames were retrieved as rendered PNGs using read-only Figma screenshot calls. The desktop PDP layer tree also confirms a 1240 px header at x = 100. No permission to redistribute template imagery or lettering was established. Use the shopping patterns with Shred the Board artwork, Montserrat and Inter. <a href="https://www.figma.com/design/X4ycyIqrsuRfPmI34t2aIF/E-commerce-Website-Template--Freebie---Community-?node-id=0-1">Reference file</a></p>
+<table>
+<thead>
+<tr>
+<th>Screen</th>
+<th>Viewed desktop / phone IDs</th>
+<th>Observation and adaptation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Home</td>
+<td>20:2 / 35:740</td>
+<td>Side-by-side hero becomes copy followed by imagery on phone. Four-product row and asymmetrical category tiles give the catalog two different browsing rhythms. Bring board categories ahead of featured products.</td>
+</tr>
+<tr>
+<td>Category</td>
+<td>26:855 / 38:234</td>
+<td>Desktop places three products across beside a sidebar. Phone uses two columns with an explicit filter entry. Replace apparel options with skate specifications and retain full product names.</td>
+</tr>
+<tr>
+<td>Filters</td>
+<td>— / 38:679</td>
+<td>Dismissible panel groups facets above Apply. Stage choices and show the actual result count before committing.</td>
+</tr>
+<tr>
+<td>Product</td>
+<td>1:2 / 35:1062</td>
+<td>Desktop has a vertical thumbnail rail and a large image beside purchase controls. On phone the image precedes horizontal thumbnails and options. Distinguish the assembled board and its bare deck.</td>
+</tr>
+<tr>
+<td>Cart</td>
+<td>31:32 / 39:1045</td>
+<td>Desktop separates line items from the order summary. Phone places the summary after the item controls. Carry size, quantity, delivery and total into guest checkout.</td>
+</tr>
+</tbody>
+</table>
+<h2>Product and order fixture</h2>
+<table>
+<thead>
+<tr>
+<th>Item carried over from Shop</th>
+<th>Existing catalog evidence</th>
+<th style="text-align:right">Proposed demo price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Foundry Flatground Complete</td>
+<td>Assembled skateboard, 8.25 in deck, 53 mm / 99A wheels</td>
+<td style="text-align:right">€99.90</td>
+</tr>
+<tr>
+<td>Foundry 8.25 Deck</td>
+<td>Replacement deck, 8.25 in wide, medium concave</td>
+<td style="text-align:right">€59.90</td>
+</tr>
+<tr>
+<td>Quay 54 Wheels</td>
+<td>54 mm, 92A</td>
+<td style="text-align:right">€34.90 per set of four</td>
+</tr>
+<tr>
+<td>Foundry F825 Trucks</td>
+<td>8.25 in axle, 55 mm tall</td>
+<td style="text-align:right">€54.90 per pair</td>
+</tr>
+</tbody>
+</table>
+<p>Prices and stock states are design fixtures. The spending example is one 8.25 in Foundry Flatground Complete at €99.90 plus €4.90 standard demo delivery, total €104.80. Two at the same delivery rate would total €204.70. No discount applies. Preserve the 8.25 in variant identity across product, cart, checkout and receipt. Never collect payment details in this demo.</p>
+<p>The existing Skate Knowledge guide confirms the fictional deck-to-F825 pairing. Quay 54 wheel clearance remains unverified. For the successful builder route, fictional assembly sheet F-01 specifies the FD-825 deck, F825 pair, Line 53 / 99A wheels, Eight 608 bearings, Cut 9 grip and Flush 7/8 hardware with stock bushings and no risers. The fit panel records the mount rectangle, axle size, bearing seats, hardware and exact combination. Six part packs total <strong>€182.40</strong>, or <strong>€187.30</strong> with standard demo delivery. Replace F-01 with manufacturer documentation and physical assembly evidence before offering the build for sale.</p>
+<h2>Rulebook trace for implementation</h2>
+<table>
+<thead>
+<tr>
+<th>Sections</th>
+<th>Design or build consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–3</td>
+<td>Preserve original files. Use the supplied frame inventory, brand and homepage section order. Credit the designer on the review cover.</td>
+</tr>
+<tr>
+<td>4–6</td>
+<td>Share SKU, variant, stock and integer-cent prices between pages. Combine OR within a facet and AND across facets. Keep the builder scoped to street/park. Check axle/deck width, hole pattern, clearance, wheel/bearing/axle interfaces and bolt length separately.</td>
+</tr>
+<tr>
+<td>7–8</td>
+<td>Use project imagery and quiet controls. Keep focus immediate. Start with 90 ms press, 160 ms release/hover/chip, 200 ms card, 260 ms drawer open, 180 ms exit and 160 ms cart feedback. Under reduced motion keep selection, status and focus, and remove travel and scaling.</td>
+</tr>
+<tr>
+<td>9–10</td>
+<td>One native page scroll. Gallery arrows supplement swipe. Scroll a long modal internally, contain focus, support Escape and return focus and scroll position to its trigger. Test 320 px reflow, 200% zoom, accessible names, reading order, live status and color contrast.</td>
+</tr>
+<tr>
+<td>11–12</td>
+<td>Test the built site with touch, keyboard and pointer in Chrome/Edge, Firefox and Safari/iOS. Verify URL state, Back, refresh persistence, interruptible motion, duplicate taps, error recovery and stock changes. Measure LCP ≤2.5 s, INP ≤200 ms and CLS ≤0.1 at p75 in the field. Confirm live delivery, returns, checkout and data handling before launch.</td>
+</tr>
+</tbody>
+</table>
+<h2>How to review and edit</h2>
+<p>Open <strong>Shred the Board — Storefront.figcraft</strong>. The first seven pages each contain a desktop, tablet and phone comparison, with alternative states beneath it. The <strong>Workbench / Components and states</strong> page holds reusable masters. Purchase feedback, focus, pending, error and reduced-motion specimens sit under Product detail. The header and footer each have a separate editable logo slot. Edit the wordmark placeholder, photo fill, vector board parts, product text, component master or Auto Layout stack independently.</p>
+<p>For playback, choose <strong>Present / Desktop 1440</strong>, <strong>Present / Tablet 834</strong> or <strong>Present / Phone 390</strong>, then the <strong>Shop</strong> or <strong>Build</strong> flow. Each playback screen is a top-level frame. FigCraft resolves a nested presentation start to its outer review board, so these pages contain playback copies. Use the shared component masters for recurring changes and mirror structural edits between review and playback frames.</p>
+<ul>
+<li><strong>Shop route.</strong> Shop all gear → Filters → Complete → 8.25 in → Show 1 result → Foundry Flatground Complete → 8.25 in → Add to cart → View cart → Guest demo checkout → Confirm demo order.</li>
+<li><strong>Builder route.</strong> Build my board → Try Quay 54 → Choose Line 53 → Review this build → Add build to cart. To check a fresh selection, use Reset setup and proceed through the six part packs.</li>
+<li><strong>Recovery.</strong> Try 9 in in Filters, add a board before selecting its width, try the sample promo code PARK10, remove the cart item, or choose Legacy trucks. The receipt reflects standard delivery or free workshop pickup. Search, filters and quantities use representative preset states.</li>
+</ul>
+<h2>Verification</h2>
+<p><strong>Visual inspection.</strong> Rendered all 21 primary screens and the seven comparison PNGs. Reviewed the full pages and the 1440 × 900 and 390 × 844 first screens. The Unslop pass differentiated the longboard and cruiser silhouettes, shortened the phone product gallery, introduced true thumbnails and brought the current builder total above the parts list on phone. The reference sidebar becomes a staged phone filter sheet. Static 320 px layouts of all seven screens passed the horizontal Auto Layout bounds check. Grip on lime measured 15.80:1 and focus blue on chalk 6.78:1.</p>
+<p><strong>Prototype.</strong> Checked nine saved link sequences at each device width, including shopping, builder recovery, quantity two, free pickup, promo, remove, no results, sort, search and gallery return. FigCraft headless Present resolved the intended frame at all 21 start checks. The Windows UI automation pipe was unavailable, so live pointer playback, Escape dispatch, focus return and perceived transition timing still require an interactive pass. The filter sheet and gallery include saved Escape targets. Reduced motion is specified as an instantaneous browser state change.</p>
+<p><strong>Figma transfer.</strong> The adjacent .fig was reopened using the established local FigCraft transfer check. The Foundry product title remained editable, its product card retained a component master, and lengthening the title in a scratch copy moved the next text line down 66 px. The transfer omits optional OpenType feature switches and prototype device settings. When importing into Figma, set the three playback viewports to 1440 × 900, 834 × 1112 and 390 × 844. Native Figma desktop playback and font rendering still need a manual check.</p>
+<p><strong>Future browser work.</strong> Implement real facet/search input, availability, error announcements, cart persistence and checkout handoff against the merchant catalog. Restore focus, scroll and selection after dialogs and Back. Test keyboard, screen readers, zoom, reduced motion, narrow layout and native scrolling on iOS, Android and desktop. Validate responsive images and measure performance against the section 10 targets before release.</p>
+</main></body></html>
